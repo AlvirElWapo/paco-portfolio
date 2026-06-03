@@ -1,0 +1,19 @@
+---
+import { profile } from '../data/profile';
+---
+<footer class="border-t border-white/8 py-10 px-6">
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+    <span class="font-editorial text-white/60 text-sm">Francisco Calvo Guzmán &mdash; {new Date().getFullYear()}</span>
+    <div class="flex items-center gap-6 text-xs text-white/30">
+      <a href={`mailto:${profile.email}`} class="hover:text-white transition-colors">{profile.email}</a>
+      <span>&middot;</span>
+      <span>{profile.phone}</span>
+      {profile.social.instagram && (
+        <a href={profile.social.instagram} target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Instagram</a>
+      )}
+      {profile.social.linkedin && (
+        <a href={profile.social.linkedin} target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">LinkedIn</a>
+      )}
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,31 @@
+---
+import { experience } from '../data/profile';
+---
+<section id="experiencia" class="py-24 px-6">
+  <div class="max-w-6xl mx-auto">
+    <p class="section-label mb-3">Trayectoria</p>
+    <h2 class="font-editorial text-white text-5xl md:text-6xl font-black mb-16">Experiencia</h2>
+
+    <div class="space-y-0">
+      {experience.map((job, i) => (
+        <div class="group grid md:grid-cols-[280px_1fr] gap-8 py-10 border-t border-white/8 hover:border-red-600/40 transition-colors">
+          <!-- Left: meta -->
+          <div>
+            <p class="text-red-500 text-xs tracking-widest uppercase font-semibold mb-2">{job.period}</p>
+            <h3 class="text-white font-semibold text-lg leading-snug mb-1">{job.role}</h3>
+            <p class="text-white/40 text-sm">{job.company}</p>
+          </div>
+          <!-- Right: highlights -->
+          <ul class="space-y-2 pt-1">
+            {job.highlights.map(h => (
+              <li class="flex gap-3 text-white/55 text-sm leading-relaxed">
+                <span class="mt-2 w-1 h-1 rounded-full bg-red-600 shrink-0"></span>
+                {h}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

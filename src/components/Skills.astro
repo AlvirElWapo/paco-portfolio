@@ -1,0 +1,70 @@
+---
+import { skills, tools, languages, interests } from '../data/profile';
+---
+<section id="habilidades" class="py-24 px-6 bg-white/[0.02]">
+  <div class="max-w-6xl mx-auto">
+    <p class="section-label mb-3">Capacidades</p>
+    <h2 class="font-editorial text-white text-5xl md:text-6xl font-black mb-16">Habilidades</h2>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
+
+      <!-- Skills -->
+      <div>
+        <h3 class="text-white/40 text-xs tracking-widest uppercase font-semibold mb-6 pb-3 border-b border-white/8">Habilidades</h3>
+        <ul class="space-y-3">
+          {skills.map(s => (
+            <li class="flex items-center gap-3 text-white/70 text-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-red-600 shrink-0"></span>
+              {s}
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Tools -->
+      <div>
+        <h3 class="text-white/40 text-xs tracking-widest uppercase font-semibold mb-6 pb-3 border-b border-white/8">Herramientas</h3>
+        <ul class="space-y-3">
+          {tools.map(t => (
+            <li class="flex items-center gap-3 text-white/70 text-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-red-600 shrink-0"></span>
+              {t}
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Languages + Interests -->
+      <div class="space-y-10">
+        <div>
+          <h3 class="text-white/40 text-xs tracking-widest uppercase font-semibold mb-6 pb-3 border-b border-white/8">Idiomas</h3>
+          <ul class="space-y-5">
+            {languages.map(l => (
+              <li>
+                <div class="flex justify-between text-sm mb-2">
+                  <span class="text-white/70">{l.lang}</span>
+                  <span class="text-white/30 text-xs">{l.level}</span>
+                </div>
+                <div class="h-[2px] bg-white/10 rounded-full overflow-hidden">
+                  <div class="h-full bg-red-600 rounded-full" style={`width: ${l.percent}%`}></div>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-white/40 text-xs tracking-widest uppercase font-semibold mb-6 pb-3 border-b border-white/8">Intereses</h3>
+          <div class="flex flex-wrap gap-2">
+            {interests.map(i => (
+              <span class="px-3 py-1 text-xs text-white/50 border border-white/10 rounded-sm hover:border-red-600/50 hover:text-white/80 transition-all">
+                {i}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

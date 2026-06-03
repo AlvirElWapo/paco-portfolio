@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ink: #0d0d0d;
+    --paper: #f5f0eb;
+    --accent: #c0392b;
+    --accent-light: #e74c3c;
+    --muted: #6b6b6b;
+    --border: #e0d9d0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--ink);
+    color: var(--paper);
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: #fff;
+  }
+}
+
+@layer components {
+  .font-editorial {
+    font-family: "Playfair Display", serif;
+  }
+
+  .section-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #ef4444;
+  }
+
+  .divider {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+  }
+}

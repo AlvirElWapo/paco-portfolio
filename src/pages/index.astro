@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Hero from '../components/Hero.astro';
+import Experience from '../components/Experience.astro';
+import Skills from '../components/Skills.astro';
+import Articles from '../components/Articles.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="Francisco Calvo Guzmán — Periodismo · Editorial · Digital"
+  description="Estudiante de Comunicación con enfoque en medios deportivos, diseño editorial y creación de contenido digital."
+>
+  <Nav />
+  <main>
+    <Hero />
+    <div id="sobre-mi"></div>
+    <Experience />
+    <Skills />
+    <Articles />
+  </main>
+  <Footer />
+</Layout>
